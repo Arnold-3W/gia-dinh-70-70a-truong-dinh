@@ -117,6 +117,35 @@
     .video-card-cap i{color:#1D9E75;font-size:16px;margin-top:1px}
     .video-card-cap b{display:block;color:#111;font-size:14px}
 
+
+    /* FAMILY TREE */
+    .ft-wrap{overflow-x:auto;padding:1rem 0 1.5rem;-webkit-overflow-scrolling:touch}
+    .ft{display:flex;flex-direction:column;align-items:center;min-width:max-content;margin:0 auto;padding:0 12px}
+    .ft-couple{display:flex;align-items:center;gap:0}
+    .ft-link{width:34px;height:2px;background:#E24B6A;position:relative}
+    .ft-link i{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:18px;color:#E24B6A;background:#FAF8F3;border-radius:50%;padding:1px}
+    .ft-card{width:156px;background:#FFFDF9;border:1px solid #E8E0D0;border-top:4px solid var(--c,#1D9E75);border-radius:14px;padding:.9rem .6rem;text-align:center;box-shadow:0 3px 10px rgba(0,0,0,.05);transition:transform .2s,box-shadow .2s}
+    .ft-card:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.1)}
+    .ft-av{width:46px;height:46px;border-radius:50%;margin:0 auto .5rem;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#fff;background:var(--c,#1D9E75)}
+    .ft-name{font-size:13px;font-weight:600;color:#111;line-height:1.3}
+    .ft-role{font-size:11px;color:#888;margin-top:2px}
+    .ft-dob{font-size:10px;color:#aaa;margin-top:3px}
+    .ft-gen{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#0F6E56;background:#E1F5EE;padding:3px 12px;border-radius:20px;margin-bottom:.6rem}
+    .ft-children{position:relative;padding-top:22px}
+    .ft-children::before{content:"";position:absolute;top:0;left:50%;height:22px;border-left:2px solid #9FD6C2}
+    .ft-row{display:flex;justify-content:center}
+    .ft-n{position:relative;display:flex;flex-direction:column;align-items:center;padding:22px 12px 0}
+    .ft-n::before,.ft-n::after{content:"";position:absolute;top:0;width:50%;height:22px;border-top:2px solid #9FD6C2}
+    .ft-n::before{right:50%}
+    .ft-n::after{left:50%;border-left:2px solid #9FD6C2}
+    .ft-n:first-child::before{border:0}
+    .ft-n:last-child::after{border:0}
+    .ft-n:last-child::before{border-right:2px solid #9FD6C2;border-radius:0 8px 0 0}
+    .ft-n:first-child::after{border-radius:8px 0 0 0}
+    .ft-n:only-child::before{border:0}
+    .ft-n:only-child::after{border-left:2px solid #9FD6C2;border-top:0;border-radius:0}
+    .ft-note{text-align:center;font-size:12px;color:#aaa;margin-top:.5rem}
+
     /* LIGHTBOX */
     #lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:9999;align-items:center;justify-content:center;flex-direction:column}
     #lb.open{display:flex}
@@ -232,6 +261,7 @@
       <a class="hero-nav-link" href="#album">Album ảnh</a>
       <a class="hero-nav-link" href="#video">Video</a>
       <a class="hero-nav-link" href="#members">Thành viên</a>
+      <a class="hero-nav-link" href="#giapha">Gia phả</a>
       <a class="hero-nav-link" href="#milestone">Dấu mốc</a>
     </div>
   </div>
@@ -430,6 +460,38 @@
 <hr class="sep">
 
 <!-- BỘ LỌC CHỦ ĐỀ -->
+<!-- GIA PHẢ -->
+<div class="bg-alt" id="giapha" style="padding:3.5rem 1.5rem;">
+  <div style="max-width:960px;margin:0 auto;">
+    <div class="section-header">
+      <div class="section-tag">Gia phả</div>
+      <h2 class="section-title">Sơ đồ cây gia phả</h2>
+      <p class="section-desc">Ba thế hệ — một mái nhà. Từ ông bà đến các con, các cháu của đại gia đình 70–70A Trương Định.</p>
+    </div>
+    <div class="ft-wrap">
+      <div class="ft">
+        <div class="ft-gen">Thế hệ 1 · Ông Bà</div>
+        <div class="ft-couple"><div class="ft-card" style="--c:#0F6E56"><div class="ft-av">NVN</div><div class="ft-name">Nguyễn Văn Ngôi</div><div class="ft-role">Ông Nội</div><div class="ft-dob">22/07/1956</div></div><div class="ft-link"><i class="ti ti-heart-filled"></i></div><div class="ft-card" style="--c:#0F6E56"><div class="ft-av">NTP</div><div class="ft-name">Nguyễn Thị Phỉ</div><div class="ft-role">Bà Nội</div><div class="ft-dob">25/05/1955</div></div></div>
+        <div class="ft-children">
+          <div class="ft-row">
+            <div class="ft-n">
+              <div class="ft-gen">Thế hệ 2 · Gia đình anh Vinh</div>
+              <div class="ft-couple"><div class="ft-card" style="--c:#854F0B"><div class="ft-av">NQV</div><div class="ft-name">Nguyễn Quang Vinh</div><div class="ft-role">Ba</div><div class="ft-dob">13/03/1979</div></div><div class="ft-link"><i class="ti ti-heart-filled"></i></div><div class="ft-card" style="--c:#854F0B"><div class="ft-av">HTB</div><div class="ft-name">Hồ Thị Thanh Bình</div><div class="ft-role">Mẹ</div><div class="ft-dob">02/11/1978</div></div></div>
+              <div class="ft-children"><div class="ft-row"><div class="ft-n"><div class="ft-card" style="--c:#534AB7"><div class="ft-av">NHK</div><div class="ft-name">Nguyễn Hồ Khang</div><div class="ft-role">Con trai</div><div class="ft-dob">11/04/2005</div></div></div><div class="ft-n"><div class="ft-card" style="--c:#534AB7"><div class="ft-av">NST</div><div class="ft-name">Nguyễn Hồ Song Thư</div><div class="ft-role">Con gái</div><div class="ft-dob">11/08/2014</div></div></div></div></div>
+            </div>
+            <div class="ft-n">
+              <div class="ft-gen">Thế hệ 2 · Gia đình chị Thảo</div>
+              <div class="ft-card" style="--c:#854F0B"><div class="ft-av">NTT</div><div class="ft-name">Nguyễn Thị Thanh Thảo</div><div class="ft-role">Chị</div><div class="ft-dob">12/08/1980</div></div>
+              <div class="ft-children"><div class="ft-row"><div class="ft-n"><div class="ft-card" style="--c:#534AB7"><div class="ft-av">MLS</div><div class="ft-name">Mai Linh San</div><div class="ft-role">Cháu</div><div class="ft-dob">17/05/2010</div></div></div><div class="ft-n"><div class="ft-card" style="--c:#534AB7"><div class="ft-av">MLD</div><div class="ft-name">Mai Linh Đan</div><div class="ft-role">Cháu</div><div class="ft-dob">25/11/2012</div></div></div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="ft-note"><i class="ti ti-arrows-horizontal"></i> Trên điện thoại, vuốt ngang để xem toàn bộ sơ đồ · Thế hệ 3 là các cháu nội, cháu ngoại</div>
+  </div>
+</div>
+
 <div class="bg-alt" style="padding:3rem 1.5rem;">
   <div style="max-width:960px;margin:0 auto;">
     <div class="section-header">
@@ -847,8 +909,9 @@
   <div class="footer-links">
     <a class="footer-link" href="#album">Album ảnh</a>
     <a class="footer-link" href="#video">Video</a>
-    <a class="footer-link" href="#">Thành viên</a>
-    <a class="footer-link" href="#">Dấu mốc</a>
+    <a class="footer-link" href="#members">Thành viên</a>
+    <a class="footer-link" href="#giapha">Gia phả</a>
+    <a class="footer-link" href="#milestone">Dấu mốc</a>
   </div>
   <div class="footer-copy">Được xây dựng với tình yêu thương — Gia đình luôn là nơi để trở về ❤️</div>
 </div>
