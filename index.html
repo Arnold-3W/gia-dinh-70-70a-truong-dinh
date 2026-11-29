@@ -98,9 +98,24 @@
 
     /* VIDEO */
     .video-section-wrap{width:100vw;height:85vh;position:relative;left:50%;transform:translateX(-50%);background:#000}
-    .video-section-wrap video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
+    .video-section-wrap video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain;background:#000}
     .video-caption{background:linear-gradient(135deg,#085041,#0F6E56);color:rgba(255,255,255,.9);font-size:13px;font-weight:500;padding:.8rem 2rem;display:flex;align-items:center;gap:8px;width:100vw;position:relative;left:50%;transform:translateX(-50%);letter-spacing:.3px}
     .video-caption i{color:#FFD166;font-size:16px}
+
+
+    /* EVENT GROUPS */
+    .event-group{margin:0 0 2rem}
+    .event-label{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin:0 0 .8rem;padding:.7rem 1rem;background:#FFFDF9;border:1px solid #E8E0D0;border-left:4px solid #1D9E75;border-radius:10px}
+    .event-label i{color:#1D9E75;font-size:18px}
+    .event-title{font-size:15px;font-weight:600;color:#111}
+    .event-date{font-size:12px;color:#888}
+    .event-count{margin-left:auto;font-size:12px;color:#aaa}
+    .video-grid{max-width:960px;margin:0 auto;padding:0 1.5rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+    .video-card{background:#FFFDF9;border:1px solid #E8E0D0;border-radius:14px;overflow:hidden}
+    .video-card video{display:block;width:100%;height:520px;background:#000;object-fit:contain}
+    .video-card-cap{padding:.8rem 1rem;font-size:13px;color:#555;display:flex;gap:8px;align-items:flex-start}
+    .video-card-cap i{color:#1D9E75;font-size:16px;margin-top:1px}
+    .video-card-cap b{display:block;color:#111;font-size:14px}
 
     /* LIGHTBOX */
     #lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:9999;align-items:center;justify-content:center;flex-direction:column}
@@ -434,7 +449,7 @@
   <div class="section-header">
     <div class="section-tag">Album ảnh</div>
     <h2 class="section-title">Hành trình qua từng năm tháng</h2>
-    <p class="section-desc">75 bức ảnh kỷ niệm của gia đình — nhấn vào ảnh để xem lớn.</p>
+    <p class="section-desc">90 bức ảnh kỷ niệm của gia đình — nhấn vào ảnh để xem lớn.</p>
   </div>
 
   <!-- NĂM 2026 -->
@@ -442,8 +457,44 @@
     <div class="year-label">
       <span class="year-badge">2026</span>
       <div class="year-line"></div>
-      <span class="year-count">41 ảnh</span>
+      <span class="year-count">56 ảnh</span>
     </div>
+  <div class="event-group">
+    <div class="event-label"><i class="ti ti-school"></i><span class="event-title">Lễ tốt nghiệp</span><span class="event-date">28/11/2026 · Đại học Quốc tế – ĐHQG-HCM</span><span class="event-count">8 ảnh</span></div>
+    <div class="photo-masonry">
+        <div class="pm-item" onclick="lbOpen(this)"><img src="Photo and Video/photos 2026/2026-11-28_tot-nghiep-nhan-bang-tren-san-khau.jpg" loading="lazy" alt="Nhận bằng trên sân khấu lễ tốt nghiệp 28/11/2026"><div class="pm-overlay"><i class="ti ti-zoom-in"></i></div></div>
+        <div class="pm-item" onclick="lbOpen(this)"><img src="Photo and Video/photos 2026/2026-11-28_tot-nghiep-chup-cung-hoi-dong.jpg" loading="lazy" alt="Chụp ảnh cùng hội đồng trong lễ tốt nghiệp"><div class="pm-overlay"><i class="ti ti-zoom-in"></i></div></div>
+        <div class="pm-item" onclick="lbOpen(this)"><img src="Photo and Video/photos 2026/2026-11-28_tot-nghiep-gia-dinh-phong-nen.jpg" loading="lazy" alt="Gia đình chụp trước phông nền lễ tốt nghiệp"><div class="pm-overlay"><i class="ti ti-zoom-in"></i></div></div>
+        <div class="pm-item" onclick="lbOpen(this)"><img src="Photo and Video/photos 2026/2026-11-28_tot-nghiep-chup-voi-me.jpg" loading="lazy" alt="Chụp cùng mẹ trong ngày tốt nghiệp"><div class="pm-overlay"><i class="ti ti-zoom-in"></i></div></div>
+        <div class="pm-item" onclick="lbOpen(this)"><img src="Photo and Video/photos 2026/2026-11-28_tot-nghiep-nhom-4-nguoi.jpg" loading="lazy" alt="Ảnh nhóm bốn người ngày tốt nghiệp"><div class="pm-overlay"><i class="ti ti-zoom-in"></i></div></div>
+        <div class="pm-item" onclick="lbOpen(this)"><img src="Photo and Video/photos 2026/2026-11-28_tot-nghiep-3-nguoi-ben-thang.jpg" loading="lazy" alt="Ba người chụp bên cầu thang"><div class="pm-overlay"><i class="ti ti-zoom-in"></i></div></div>
+        <div class="pm-item" onclick="lbOpen(this)"><img src="Photo and Video/photos 2026/2026-11-28_tot-nghiep-selfie-ba-nguoi.jpg" loading="lazy" alt="Selfie ba người ngày tốt nghiệp"><div class="pm-overlay"><i class="ti ti-zoom-in"></i></div></div>
+        <div class="pm-item" onclick="lbOpen(this)"><img src="Photo and Video/photos 2026/2026-11-28_tot-nghiep-tang-hoa.jpg" loading="lazy" alt="Tặng hoa chúc mừng tốt nghiệp"><div class="pm-overlay"><i class="ti ti-zoom-in"></i></div></div>
+    </div>
+  </div>
+  <div class="event-group">
+    <div class="event-label"><i class="ti ti-camera"></i><span class="event-title">Chụp kỷ yếu áo cử nhân & váy hồng</span><span class="event-date">14–15/11/2026</span><span class="event-count">4 ảnh</span></div>
+    <div class="photo-masonry">
+        <div class="pm-item" onclick="lbOpen(this)"><img src="Photo and Video/photos 2026/2026-11-14_le-tot-nghiep-ao-cu-nhan-chan-dung.jpg" loading="lazy" alt="Chân dung áo cử nhân"><div class="pm-overlay"><i class="ti ti-zoom-in"></i></div></div>
+        <div class="pm-item" onclick="lbOpen(this)"><img src="Photo and Video/photos 2026/2026-11-14_vay-hong-hai-chi-em.jpg" loading="lazy" alt="Hai chị em trong váy hồng"><div class="pm-overlay"><i class="ti ti-zoom-in"></i></div></div>
+        <div class="pm-item" onclick="lbOpen(this)"><img src="Photo and Video/photos 2026/2026-11-14_vay-hong-thu-vien.jpg" loading="lazy" alt="Váy hồng tại thư viện"><div class="pm-overlay"><i class="ti ti-zoom-in"></i></div></div>
+        <div class="pm-item" onclick="lbOpen(this)"><img src="Photo and Video/photos 2026/2026-11-15_truong-cu.jpg" loading="lazy" alt="Về thăm trường cũ"><div class="pm-overlay"><i class="ti ti-zoom-in"></i></div></div>
+    </div>
+  </div>
+  <div class="event-group">
+    <div class="event-label"><i class="ti ti-sun"></i><span class="event-title">Chuyến đi cuối tuần</span><span class="event-date">31/10/2026</span><span class="event-count">2 ảnh</span></div>
+    <div class="photo-masonry">
+        <div class="pm-item" onclick="lbOpen(this)"><img src="Photo and Video/photos 2026/2026-10-31_chup-nhom-truoc-cong.jpg" loading="lazy" alt="Chụp nhóm trước cổng chùa"><div class="pm-overlay"><i class="ti ti-zoom-in"></i></div></div>
+        <div class="pm-item" onclick="lbOpen(this)"><img src="Photo and Video/photos 2026/2026-10-31_bua-trua-gia-dinh.jpg" loading="lazy" alt="Bữa trưa gia đình"><div class="pm-overlay"><i class="ti ti-zoom-in"></i></div></div>
+    </div>
+  </div>
+  <div class="event-group">
+    <div class="event-label"><i class="ti ti-tools-kitchen-2"></i><span class="event-title">Bữa ăn gia đình</span><span class="event-date">19/09/2026</span><span class="event-count">1 ảnh</span></div>
+    <div class="photo-masonry">
+        <div class="pm-item" onclick="lbOpen(this)"><img src="Photo and Video/photos 2026/2026-09-19_bua-an-gia-dinh.jpg" loading="lazy" alt="Bữa ăn gia đình tháng 9/2026"><div class="pm-overlay"><i class="ti ti-zoom-in"></i></div></div>
+    </div>
+  </div>
+    <div class="event-label"><i class="ti ti-calendar-event"></i><span class="event-title">Những khoảnh khắc trước đó trong năm 2026</span><span class="event-date">Nha Trang, Ngày của Cha và các dịp khác</span><span class="event-count">41 ảnh</span></div>
     <div class="photo-masonry" id="gallery-2026">
       <div class="pm-item" onclick="lbOpen(this)"><img src="Photo and Video/photos 2026/z7883252360408_41f76218fca2e86f4d3fc34c3a02fa2a.jpg" loading="lazy" alt="Ảnh gia đình 2026"><div class="pm-overlay"><i class="ti ti-zoom-in"></i></div></div>
       <div class="pm-item" onclick="lbOpen(this)"><img src="Photo and Video/photos 2026/z7883254655121_a6a8521abf316110f1e94f9736c4e52e.jpg" loading="lazy" alt="Ảnh gia đình 2026"><div class="pm-overlay"><i class="ti ti-zoom-in"></i></div></div>
@@ -543,7 +594,40 @@
   <div class="section-header">
     <div class="section-tag">Video gia đình</div>
     <h2 class="section-title">Những chuyến đi đáng nhớ</h2>
-    <p class="section-desc">Kỷ niệm du lịch cùng nhau — mỗi hành trình là một trang ký ức đẹp.</p>
+    <p class="section-desc">Kỷ niệm du lịch và những dịp đáng nhớ cùng nhau — mỗi hành trình là một trang ký ức đẹp.</p>
+  </div>
+</div>
+
+
+<!-- Video mới: tháng 11/2026 -->
+<div class="video-block-label" style="max-width:960px;margin:2.5rem auto 10px;padding:0 1.5rem;display:flex;align-items:center;gap:10px">
+  <span style="background:linear-gradient(135deg,#1D9E75,#0F6E56);color:#fff;font-size:12px;font-weight:700;padding:4px 14px;border-radius:20px;">2026</span>
+  <span style="font-size:15px;font-weight:600;color:#111;">Lễ tốt nghiệp</span>
+  <span style="font-size:13px;color:#888;">28/11/2026</span>
+</div>
+<div class="video-section-wrap">
+  <video controls preload="metadata">
+    <source src="Photo and Video/Video/2026-11-28_tot-nghiep-nhan-bang.mp4" type="video/mp4">
+  </video>
+</div>
+<div class="video-caption">
+  <i class="ti ti-school"></i>
+  <span>Nhận bằng trên sân khấu &nbsp;·&nbsp; 28/11/2026 &nbsp;·&nbsp; Đại gia đình 70–70A Trương Định</span>
+</div>
+
+<div class="video-block-label" style="max-width:960px;margin:2.5rem auto 10px;padding:0 1.5rem;display:flex;align-items:center;gap:10px">
+  <span style="background:linear-gradient(135deg,#1D9E75,#0F6E56);color:#fff;font-size:12px;font-weight:700;padding:4px 14px;border-radius:20px;">2026</span>
+  <span style="font-size:15px;font-weight:600;color:#111;">Khoảnh khắc đáng yêu</span>
+  <span style="font-size:13px;color:#888;">25/11/2026</span>
+</div>
+<div class="video-grid">
+  <div class="video-card">
+    <video controls preload="metadata"><source src="Photo and Video/Video/2026-11-25_be-gai-dang-yeu.mp4" type="video/mp4"></video>
+    <div class="video-card-cap"><i class="ti ti-heart"></i><span><b>Bé gái đáng yêu</b>25/11/2026</span></div>
+  </div>
+  <div class="video-card">
+    <video controls preload="metadata"><source src="Photo and Video/Video/2026-11-25_sinh-nhat-thoi-nen.mp4" type="video/mp4"></video>
+    <div class="video-card-cap"><i class="ti ti-cake"></i><span><b>Sinh nhật – thổi nến</b>25/11/2026</span></div>
   </div>
 </div>
 
@@ -676,7 +760,21 @@
           <p class="tl-desc">Chuyến du lịch Nha Trang (30/05 – 01/06/2026) — lần đầu tiên cả đại gia đình cùng khám phá biển, tạo nên bộ ảnh và video kỷ niệm đáng nhớ.</p>
           <div class="tl-tags">
             <span class="tl-tag green"><i class="ti ti-beach"></i> Du lịch biển</span>
-            <span class="tl-tag green"><i class="ti ti-camera"></i> Kỷ niệm 75 ảnh</span>
+            <span class="tl-tag green"><i class="ti ti-camera"></i> Kỷ niệm 90 ảnh</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot" style="background:#534AB7;"><i class="ti ti-school"></i></div>
+        <div class="tl-line"></div>
+        <div class="tl-card">
+          <div class="tl-year">Tháng 11 / 2026</div>
+          <h3 class="tl-title">Lễ tốt nghiệp 28/11/2026</h3>
+          <p class="tl-desc">Cả gia đình cùng chung vui trong ngày lễ tốt nghiệp — bộ ảnh và video kỷ niệm đã được cập nhật trong album.</p>
+          <div class="tl-tags">
+            <span class="tl-tag purple"><i class="ti ti-school"></i> Tốt nghiệp</span>
+            <span class="tl-tag purple"><i class="ti ti-camera"></i> 15 ảnh · 3 video mới</span>
           </div>
         </div>
       </div>
